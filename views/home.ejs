@@ -1,0 +1,15 @@
+<%-include("partials/header")-%>
+<h1>Home</h1>
+
+
+<p> <%=locals.homeStartingContent %> </p>
+
+
+<%allPosts.forEach(post => {%>
+    <h4><em> <%=post.title%></em></h4>
+    <p> <%=post.content.slice(0,100)%>...<a href="/post/<%=post.title%>">read more</a></p>
+    
+<%});%>
+
+
+<%-include("partials/footer")-%>
